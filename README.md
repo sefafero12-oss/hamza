@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arka Plan PNG</title>
+  <title>Arka Plan Görsel</title>
   <style>
     * {
       margin: 0;
@@ -14,7 +14,7 @@
     body {
       min-height: 100vh;
       min-height: 100dvh;
-      background-image: url("gorsel.png");
+      background-image: url("5c90558237c977b9b72c1484b97194cb.jpg");
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
