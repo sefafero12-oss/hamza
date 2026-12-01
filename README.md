@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tam Ekran Görsel</title>
+  <title>Arka Plan JPG</title>
   <style>
     * {
       margin: 0;
@@ -11,17 +11,16 @@
       box-sizing: border-box;
     }
 
-    .bg-img {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      z-index: -1;
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-image: url("https://raw.githubusercontent.com/KULLANICI_ADI/DEPO_ADI/main/5c90558237c977b9b72c1484b97194cb.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
     }
   </style>
 </head>
 <body>
-  <img class="bg-img" src="5c90558237c977b9b72c1484b97194cb.jpg" alt="Arka plan" />
 </body>
 </html>
